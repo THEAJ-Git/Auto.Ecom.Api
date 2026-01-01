@@ -1,0 +1,6 @@
+@Auto.Ecom.Api_HostAddress = http://localhost:5164
+
+GET {{Auto.Ecom.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
